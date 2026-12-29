@@ -1,0 +1,4 @@
+# Pinned to an exact version and installed as a prebuilt wheel only (pip --only-binary :all:),
+# so no package build code runs. NOT hash-locked: the wheel's contents are not verified against hashes.
+# Version range required by the reader: >=46,<47.
+cryptography==46.0.7
